@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "ION-Decoding"
+type: software
+repository-code: "https://github.com/m-rastegari/ION-Decoding"
+authors:
+  - family-names: Rastegari
+    given-names: Mohsen
+    affiliation: "Biomedical Engineering Department, University of Isfahan"
+  - family-names: Marateb
+    given-names: Hamid Reza
+    affiliation: "Biomedical Engineering Department, University of Isfahan"
+keywords:
+  - spike sorting
+  - extracellular recording
+  - OPTICS
+  - MATLAB
+preferred-citation:
+  type: article
+  title: "ION-Decoding: A Single-channel Interactive Offline Neural Decoding Algorithm for a large number of neurons"
+  authors:
+    - family-names: Rastegari
+      given-names: Mohsen
+    - family-names: Marateb
+      given-names: Hamid Reza
+  journal: bioRxiv
+  year: 2020
+  doi: "10.1101/2020.11.16.385583"
+  url: "https://www.biorxiv.org/content/10.1101/2020.11.16.385583v1"

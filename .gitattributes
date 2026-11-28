@@ -1,0 +1,14 @@
+* text=auto
+
+*.m      text eol=lf
+*.md     text eol=lf
+
+*.fig    binary
+*.mat    binary
+*.mexw32 binary
+*.dll    binary
+*.dat    binary
+*.smr    binary
+*.pdf    binary
+*.doc    binary
+*.png    binary

@@ -1,0 +1,13 @@
+# MATLAB
+*.asv
+*.m~
+*.autosave
+slprj/
+codegen/
+
+# EMGlab writes its user preferences here
+emglab1.03/emglab.prefs
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
